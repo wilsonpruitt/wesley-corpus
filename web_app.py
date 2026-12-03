@@ -193,6 +193,15 @@ def nl2br(text: str):
 
 templates.env.filters["nl2br"] = nl2br
 
+# One translation, one home: where the same text is published as a reading edition
+# elsewhere, that page is canonical and this one links to it. (Christian Library is
+# home for texts it carries; decided 2026-12-03.)
+CANONICAL_HOME = {
+    "jw/works/collection-of-prayers-for-families":
+        "https://achristianlibrary.org/works/a-collection-of-prayers-for-families/",
+}
+templates.env.globals["CANONICAL_HOME"] = CANONICAL_HOME
+
 # Mount SWI API router
 from strangely_warm_index.api import router as swi_router
 app.include_router(swi_router)

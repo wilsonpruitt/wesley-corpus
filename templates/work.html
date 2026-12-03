@@ -2,7 +2,7 @@
 {% block title %}{{ work.title }} — {{ author_name }} — Wesley Corpus{% endblock %}
 {% block head_extra %}
 {% set canonical = request.url_for('work_page', author=work.id.split('/')[0], corpus=work.id.split('/')[1], rest=work.id.split('/', 2)[2]) %}
-<link rel="canonical" href="{{ canonical }}">
+<link rel="canonical" href="{{ CANONICAL_HOME.get(work.id, canonical) }}">
 {% if prev_work %}<link rel="prev" href="/{{ prev_work.id }}">{% endif %}
 {% if next_work %}<link rel="next" href="/{{ next_work.id }}">{% endif %}
 <link rel="alternate" type="text/plain" href="{{ canonical }}.txt">
@@ -39,6 +39,7 @@
   </nav>
 
   <h1>{{ work.title }}</h1>
+  {% if CANONICAL_HOME.get(work.id) %}<p class="meta">The reading edition of this text is in <a href="{{ CANONICAL_HOME[work.id] }}"><em>A Christian Library</em></a>; this copy is for searching alongside Wesley&rsquo;s other writings.</p>{% endif %}
   <p class="meta">
     <span>{{ author_name }}</span>
     {% if work.date_composed %}&middot; <time datetime="{{ work.date_composed }}">{{ work.date_composed }}</time>{% endif %}
