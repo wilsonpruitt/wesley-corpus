@@ -3085,91 +3085,6 @@
       "scored_at": "2026-01-29 14:28:53"
     },
     {
-      "file": "cleaned/john-wesley/notes-on-new-testament.txt",
-      "stem": "notes-on-new-testament",
-      "author": "john-wesley",
-      "source_type": "notes",
-      "title": "Notes On New Testament",
-      "word_count": 420454,
-      "overall_score": 89,
-      "label": "Strangely Warmed",
-      "dimensions": {
-        "grace_theology": {
-          "score": 95,
-          "explanation": "102 grace phrase(s); 756 grace-related term(s)"
-        },
-        "scriptural_density": {
-          "score": 95,
-          "explanation": "231 scripture reference(s); 5 scriptural allusion(s)"
-        },
-        "holiness_emphasis": {
-          "score": 95,
-          "explanation": "19 holiness phrase(s); 285 holiness-related term(s)"
-        },
-        "experiential_religion": {
-          "score": 95,
-          "explanation": "107 experiential phrase(s); 164 experiential term(s)"
-        },
-        "catholic_spirit": {
-          "score": 95,
-          "explanation": "103 catholic spirit phrase(s); 305 ecumenical term(s)"
-        },
-        "social_holiness": {
-          "score": 95,
-          "explanation": "15 social holiness phrase(s); 1059 social justice term(s)"
-        },
-        "wesleyan_vocabulary": {
-          "score": 95,
-          "explanation": "328 curated Wesleyan phrase(s); 78 distinctive term(s)"
-        }
-      },
-      "semantic_score": 72,
-      "top_markers": [
-        {
-          "text": "grace of God",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "new birth",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "born again",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "blood of Christ",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "death of Christ",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "merits of Christ",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "Son of God",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "Mediator",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "died for all",
-          "dimension": "Grace Theology"
-        },
-        {
-          "text": "for all mankind",
-          "dimension": "Grace Theology"
-        }
-      ],
-      "summary": "This text scores 89/100 (Strangely Warmed). It shows strongest affinity in Grace Theology, Scriptural Density, Holiness Emphasis. Score reduced by 5 points for Calvinist theological markers (46 found). Semantically closest to the 'primitive-christianity' theme.",
-      "scored_at": "2026-01-29 14:29:08"
-    },
-    {
       "file": "cleaned/john-wesley/plain-account-of-christian-perfection.txt",
       "stem": "plain-account-of-christian-perfection",
       "author": "john-wesley",
@@ -15493,10 +15408,95 @@
       ],
       "summary": "This text scores 72/100 (Strongly Wesleyan). It shows strongest affinity in Social Holiness, Wesleyan Vocabulary. It lacks emphasis on Scriptural Density, Holiness Emphasis. Semantically closest to the 'works-mercy' theme.",
       "scored_at": "2026-01-29 14:30:13"
+    },
+    {
+      "file": "cleaned/john-wesley/notes-on-new-testament-wesley.txt",
+      "stem": "notes-on-new-testament-wesley",
+      "author": "john-wesley",
+      "source_type": "notes",
+      "title": "Notes On New Testament Wesley",
+      "word_count": 325090,
+      "overall_score": 98,
+      "label": "Strangely Warmed",
+      "dimensions": {
+        "grace_theology": {
+          "score": 95,
+          "explanation": "202 grace phrase(s); 786 grace-related term(s)"
+        },
+        "scriptural_density": {
+          "score": 95,
+          "explanation": "48 scripture reference(s); 18 scriptural allusion(s)"
+        },
+        "holiness_emphasis": {
+          "score": 95,
+          "explanation": "34 holiness phrase(s); 504 holiness-related term(s)"
+        },
+        "experiential_religion": {
+          "score": 95,
+          "explanation": "187 experiential phrase(s); 293 experiential term(s)"
+        },
+        "catholic_spirit": {
+          "score": 95,
+          "explanation": "66 catholic spirit phrase(s); 229 ecumenical term(s)"
+        },
+        "social_holiness": {
+          "score": 95,
+          "explanation": "68 social holiness phrase(s); 1080 social justice term(s)"
+        },
+        "wesleyan_vocabulary": {
+          "score": 95,
+          "explanation": "392 curated Wesleyan phrase(s); 77 distinctive term(s)"
+        }
+      },
+      "semantic_score": 0,
+      "top_markers": [
+        {
+          "text": "preventing grace",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "sanctifying grace",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "free grace",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "grace of God",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "saving grace",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "grace upon grace",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "pardoning love",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "saving faith",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "new birth",
+          "dimension": "Grace Theology"
+        },
+        {
+          "text": "born again",
+          "dimension": "Grace Theology"
+        }
+      ],
+      "summary": "This text scores 98/100 (Strangely Warmed). It shows strongest affinity in Grace Theology, Scriptural Density, Holiness Emphasis.",
+      "scored_at": "2026-12-09 08:58:55"
     }
   ],
   "metadata": {
     "total_files": 186,
-    "last_updated": "2026-01-29 14:30:13"
+    "last_updated": "2026-12-09 08:58:55"
   }
 }
