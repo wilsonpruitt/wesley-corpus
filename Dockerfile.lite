@@ -29,6 +29,12 @@ COPY metadata/ metadata/
 
 # Copy corpus data (no embeddings — semantic search/scoring disabled)
 COPY chunked/cleaned_passages.jsonl chunked/cleaned_passages.jsonl
+# Re-segmented reading pages (journal by entry, Notes by chapter, 1780 hymns
+# by number). web_app.py skips a missing file silently, so without these the
+# /jw/journal, /jw/notes-nt, /jw/notes-ot and /cw/hymns/1780 pages render empty.
+COPY chunked/journal_by_entry.jsonl chunked/journal_by_entry.jsonl
+COPY chunked/notes_by_chapter.jsonl chunked/notes_by_chapter.jsonl
+COPY chunked/hymns_1780_by_number.jsonl chunked/hymns_1780_by_number.jsonl
 COPY cleaned/ cleaned/
 
 EXPOSE 8000

@@ -269,9 +269,20 @@ LEGACY_PASSAGE_REDIRECT: dict[str, tuple[str, str | None]] = {}
 
 
 def _load_passages():
+    # Yearly-digest letter passages that duplicate an individual letter
+    # (scripts/find_digest_duplicates.py): keep them out of search and /random.
+    # Their old /passage/ URLs still resolve via LEGACY_PASSAGE_REDIRECT.
+    dup_path = META / "letters-digest-duplicates.txt"
+    digest_dups = set(dup_path.read_text().split()) if dup_path.exists() else set()
     with open(CHUNKED / "cleaned_passages.jsonl") as f:
         for line in f:
             p = json.loads(line)
+            if p["id"] in digest_dups:
+                continue
+            # Unfilled ingest stubs (8 CW hymns, see KNOWN_CW_PLACEHOLDERS in
+            # scripts/build_works.py): never serve them in search or /random.
+            if p.get("text", "").strip() == "Paste hymn text here":
+                continue
             PASSAGES.append(p)
             PASSAGES_BY_ID[p["id"]] = p
 
@@ -1061,6 +1072,14 @@ def work_page(request: Request, author: str, corpus: str, rest: str):
     work = WORKS_BY_SLUG.get(slug)
     if not work:
         return HTMLResponse("Not found", status_code=404)
+
+    # A known duplicate (or a placeholder stub whose text lives elsewhere)
+    # has one home: send readers there instead of serving the stub.
+    reason = work.get("closed_reason") or ""
+    if fmt == "html" and reason.startswith("duplicate-of:"):
+        target = reason.split("duplicate-of:", 1)[1]
+        if target in WORKS_BY_SLUG:
+            return RedirectResponse(f"/{target}", status_code=301)
 
     passages = _work_passages(work)
 

@@ -57,6 +57,21 @@ CW_SERMON_RE = re.compile(r"^cw-sermon-(\w+)$")
 # Wesley memoir volume under a different edition. See Phase 1 notes.
 KNOWN_SERMON_DUPLICATES = {"jw-sermon-cw1816-xiii": "jw/sermons/109"}
 
+# Eight CW hymn stubs were ingested as the bare placeholder "Paste hymn text
+# here" (raw/charles-wesley/<slug>.txt never filled in). Each hymn is already
+# in the corpus, so the stub redirects to that copy rather than holding a
+# second one (one text, one home). Found 2026-12-09.
+KNOWN_CW_PLACEHOLDERS = {
+    "cw-and-can-it-be": "cw/hymns/1780/185",
+    "cw-o-thou-who-camest-from-above": "cw/hymns/1780/300",
+    "cw-a-hymn-for-christmas-day": "cw/hymns/misc/045-hymn-for-christmas-day",
+    "cw-and-are-we-yet-alive": "cw/hymns/1780/449",
+    "cw-captain-of-israels-host": "cw/hymns/1780/299",
+    "cw-come-let-us-use-the-grace-divine": "cw/hymns/1780/501",
+    "cw-thou-hidden-source-of-calm-repose": "cw/hymns/1780/193",
+    "cw-where-shall-my-wondering-soul-begin": "cw/hymns/1780/29",
+}
+
 
 def load_passages():
     works = defaultdict(list)  # source_id -> [passage dict, ...]
@@ -352,6 +367,8 @@ def quality_flag(source_id, noise_row, corpus):
     if corpus == "jw-sermons-duplicate":
         target = KNOWN_SERMON_DUPLICATES[source_id]
         return False, f"duplicate-of:{target}"
+    if source_id in KNOWN_CW_PLACEHOLDERS:
+        return False, f"duplicate-of:{KNOWN_CW_PLACEHOLDERS[source_id]}"
     if corpus == "jw-sermons-misattributed":
         return False, "not-composed-by-john-wesley-see-sermon-misattributed.csv"
     if noise_row is None:

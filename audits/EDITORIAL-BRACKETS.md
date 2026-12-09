@@ -72,7 +72,7 @@ Hidden Source of Calm Repose, Where Shall My Wondering Soul Begin.
       ⚠ Dockerfile.lite does not COPY journal_by_entry.jsonl, so this file is not deployed.
 - [x] web app: numbered markers in the text + "Editor's notes" list (passage + work pages);
       local render checked; sentinels 51 pass, 1 fail (pre-existing: 1739 Preface not ingested).
-- [ ] Fly deploy (own OK)
+- [x] Fly deploy 2026-12-09 (92bf8cc), live check OK
 
 ## Kept as Wesley's (worth knowing)
 Wesley's own bracketed replies in the 1740 Moravian letters; his later footnotes in letters
@@ -85,3 +85,16 @@ NT Notes "[He seems to mean…]".
 ## Also found
 - Some letters are in the corpus TWICE under two id schemes (`jw-letter-1740-05-to-the-church-
   at-herrnhut-001` = `jw-letters-1740-006`). Not investigated.
+
+## Follow-ups done 2026-12-09 (second commit)
+- Reading pages were EMPTY in production: Dockerfile.lite never copied journal_by_entry,
+  notes_by_chapter, hymns_1780_by_number (web_app skips a missing file silently).
+  1,753 pages (56 journal years, 260 NT + 709 OT Notes chapters, 728 1780 hymns). Fixed.
+- 8 placeholder hymns -> `duplicate-of:` the copy already in the corpus
+  (`KNOWN_CW_PLACEHOLDERS` in build_works.py); work pages 301 there; the stub passages
+  are skipped at load. Raw stub files left in place (Wilson's).
+- Yearly-digest letters: 2,681 of 2,719 passages duplicate individual letters
+  (`scripts/find_digest_duplicates.py` -> `metadata/letters-digest-duplicates.txt`),
+  now skipped in search and /random. The other 38 hold text found nowhere else and stay.
+- Still open: three digest passages are Telford's chronology tables, not letters
+  (jw-letters-1767-000, -1770-000, -1772-000).
