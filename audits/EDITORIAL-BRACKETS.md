@@ -96,5 +96,11 @@ NT Notes "[He seems to mean…]".
 - Yearly-digest letters: 2,681 of 2,719 passages duplicate individual letters
   (`scripts/find_digest_duplicates.py` -> `metadata/letters-digest-duplicates.txt`),
   now skipped in search and /random. The other 38 hold text found nowhere else and stay.
-- Still open: three digest passages are Telford's chronology tables, not letters
-  (jw-letters-1767-000, -1770-000, -1772-000).
+- Telford's year introductions (chronology + commentary in 1767, 1770, 1772; chapter
+  titles in 1780a, 1786a) lifted out of the digest files' first passages into
+  editor_notes (`scripts/lift_telford_year_intros.py`). No other chronology runs found
+  in any John Wesley passage.
+
+## Run order after any re-clean of the corpus
+`clean_corpus.py` -> `scripts/separate_editor_notes.py` -> `scripts/separate_editor_notes_entries.py`
+-> `scripts/lift_telford_year_intros.py` -> `scripts/find_digest_duplicates.py`

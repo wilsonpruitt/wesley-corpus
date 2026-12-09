@@ -25,3 +25,4 @@ chunked/swi_cache.db
 
 # Backups written by scripts/separate_editor_notes*.py
 chunked/*.bak-pre-editor-notes
+chunked/*.bak-pre-year-intros

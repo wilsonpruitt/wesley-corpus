@@ -1663,6 +1663,7 @@ jw-letters-1769-035
 jw-letters-1769-036
 jw-letters-1769-037
 jw-letters-1769-038
+jw-letters-1770-000
 jw-letters-1770-001
 jw-letters-1770-002
 jw-letters-1770-003
@@ -1778,6 +1779,7 @@ jw-letters-1771-072
 jw-letters-1771-073
 jw-letters-1771-074
 jw-letters-1771-075
+jw-letters-1772-000
 jw-letters-1772-001
 jw-letters-1772-002
 jw-letters-1772-003
@@ -2137,6 +2139,7 @@ jw-letters-1779-025
 jw-letters-1779-026
 jw-letters-1779-027
 jw-letters-1779-028
+jw-letters-1780a-000
 jw-letters-1780a-001
 jw-letters-1780a-002
 jw-letters-1780a-003
