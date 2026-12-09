@@ -1,0 +1,385 @@
+key	verdict	confidence	reason
+jw-letter-1785a-01-to-dean-d---000#3	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-01-to-dean-d---000#4	EDITOR	low	editor's correction of Glasgow to Edinburgh
+jw-letter-1785a-06-to-mrs-freeman-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-09-to-robert-carr-brackenbury-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-18-to-his-brother-charles-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-33-to-his-brother-charles-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-33-to-his-brother-charles-000#3	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-39-to-his-brother-charles-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785a-39-to-his-brother-charles-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-01-to-ann-bolton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-01-to-ann-bolton-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-04-to-arthur-keene-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-04-to-arthur-keene-000#3	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-05-to-alexander-surer-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-08-to-john-ogilvie-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-09-to-his-brother-charles-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-10-to-christopher-hopper-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-11-to-robert-costerdine-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-12-to-john-valton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-16-to-his-brother-charles-000#0	EDITOR	high	editor's headnote introducing Charles's reply
+jw-letter-1785b-18-to-mrs-fletcher-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-20-to-thomas-wride-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-20-to-thomas-wride-000#4	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-24-to-simon-day-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-25-to-francis-asbury-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1785b-38-to-john-bredin-000#3	EDITOR	high	editor's note introducing fly-leaf postscript
+jw-letter-1785b-48-to-mary-cooke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-08-to-adam-clarke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-12-to-john-ogilvie-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-22-to-john-stretton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-25-to-samuel-bardsley-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-30-to-his-brother-charles-001#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-31-to-hannah-ball-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-40-to-his-brother-charles-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1786a-42-to-kitty-warren-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-02-to-francis-wrigley-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-06-to-mr-torry-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-06-to-mr-torry-000#1	EDITOR	low	editor's intro plus preachers' plan quoted
+jw-letter-1786b-08-to-elizabeth-briggs-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1786b-14-to-walter-churchey-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-18-to-george-merryweather-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-23-to-john-valton-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-31-to-thomas-warwick-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1786b-43-to-zachariah-yewdall-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1787-08-to-the-rev-mr-heath-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1787-15-to-henry-moore-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1787-15-to-henry-moore-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1787-18-to-jonathan-crowther-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1787-27-to-mrs-rogers-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1787-33-to-adam-clarke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1787-37-to-francis-asbury-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1787-40-to-adam-clarke-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1787-48-to-arthur-keene-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-04-to-joseph-pescod-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-05-to-henry-moore-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-15-to-charles-wesley-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-19-to-his-brother-charles-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-19-to-his-brother-charles-000#3	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-29-to-adam-clarke-000#3	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-34-to-agnes-collinson-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1788a-37-to-henry-moore-000#2	EDITOR	high	translation of Wesley's Latin
+jw-letter-1788a-41-to-peard-dickinson-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-65-to-henry-moore-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-67-to-peard-dickinson-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788a-67-to-peard-dickinson-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-02-to-francis-wrigley-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-06-to-walter-churchey-001#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-07-to-kitty-warren-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-07-to-kitty-warren-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-18-to-arthur-keene-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-26-to-thomas-cooper-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-29-to-joseph-benson-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-29-to-joseph-benson-000#4	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-30-to-francis-asbury-000#0	WESLEY	low	salutation continuing letter text
+jw-letter-1788b-30-to-francis-asbury-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-37-to-lady-maxwell-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-42-to-joseph-cownley-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-48-to-peter-mill-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1788b-49-to-thomas-carlill-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1788b-52-to-benjamin-rhodes-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1788b-57-to-jasper-winscom-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-01-to-benjamin-rhodes-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-15-to-mrs-rogers-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-19-to-walter-churchey-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1789a-27-to-susanna-knapp-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1789a-31-to-adam-clarke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-35-to-harriet-lewis-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-36-to-thomas-wride-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-38-to-peard-dickinson-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-39-to-lancelot-harrison-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-40-to-alexander-knox-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-56-to-walter-churchey-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-58-to-mrs-mullis-000#0	SUPPLY	low	place name supplied in Wesley's dateline
+jw-letter-1789a-61-to-mrs-crosby-000#0	EDITOR	high	manuscript note
+jw-letter-1789a-69-to-adam-clarke-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-77-to-henry-moore-000#6	EDITOR	high	editor identification or note in third person
+jw-letter-1789a-87-to-richard-bunt-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-01-to-ann-bolton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-04-to-mr-------000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-07-to-ann-bolton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-13-to-dr-bradshaw-000#0	EDITOR	high	translation of Latin legal phrase
+jw-letter-1789b-20-to-the-printer-of-the-bristol-gazette-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-23-to-mrs-armstrong-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-26-to-henry-moore-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-29-to-jonathan-brown-isle-of-man-000#0	SUPPLY	low	month supplied in Wesley's dateline
+jw-letter-1789b-32-to-elizabeth-baker-000#8	EDITOR	high	manuscript note
+jw-letter-1789b-40-to-john-mason-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-46-to-george-baldwin-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-48-to-richard-rodda-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-54-to-adam-clarke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1789b-54-to-adam-clarke-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-07-to-adam-clarke-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-23-to-jasper-winscom-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-23-to-jasper-winscom-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-29-to-dr-pretyman-tomline-bishop-of-lincoln-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-31-to-peard-dickinson-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-34-to-thomas-taylor-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-35-to-the-printer-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-45-to-his-niece-sarah-wesley-001#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-48-to-henry-moore-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-49-to-george-holder-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-51-to-henry-moore-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-56-to-william-thom-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790a-57-to-dr-pretyman-tomline-bishop-of-lincoln-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-05-to-mrs-cock-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-07-to-william-robarts-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-15-to-william-mears-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-16-to-his-niece-sarah-wesley-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-17-to-james-creighton-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-19-to-jasper-winscom-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-19-to-jasper-winscom-000#2	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-23-to-his-niece-sarah-wesley-000#6	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-26-to-thomas-taylor-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-34-to-his-niece-sarah-wesley-000#1	EDITOR	high	editor identification or note in third person
+jw-letter-1790b-38-to-samuel-wood-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1790b-44-to-richard-whatcoat-000#0	EDITOR	low	dateline supplied by editor
+jw-letter-1791-01-to-richard-rodda-000#0	SUPPLY	low	month supplied in Wesley's dateline
+jw-letter-1791-18-to-alice-cambridge-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1791-24-to-thomas-taylor-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1791-28-to-john-ogilvie-000#0	EDITOR	high	editor identification or note in third person
+jw-letter-1791-30-to-william-wilberforce-000#0	EDITOR	high	translation of Latin phrase
+jw-letters-1721-000#0	EDITOR	high	editor's note quoting school records
+jw-letters-1721-000#2	EDITOR	high	editor identification or note in third person
+jw-letters-1723-001#1	EDITOR	high	editor identification or note in third person
+jw-letters-1723-003#1	EDITOR	high	editor identification or note in third person
+jw-letters-1723-003#2	EDITOR	high	editor identification or note in third person
+jw-letters-1724-001#0	EDITOR	high	editor identification or note in third person
+jw-letters-1724-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1724-002#1	EDITOR	high	editor identification or note in third person
+jw-letters-1724-003#0	EDITOR	high	editor identification or note in third person
+jw-letters-1724-006#0	EDITOR	high	editor identification or note in third person
+jw-letters-1725-001#0	EDITOR	high	editor identification or note in third person
+jw-letters-1725-004#0	EDITOR	high	editor identification or note in third person
+jw-letters-1725-004#1	EDITOR	high	editor identification or note in third person
+jw-letters-1725-004#2	EDITOR	high	editor identification or note in third person
+jw-letters-1725-007#1	EDITOR	high	editor identification or note in third person
+jw-letters-1725-011#0	EDITOR	high	editor identification or note in third person
+jw-letters-1725-013#2	EDITOR	high	editor identification or note in third person
+jw-letters-1726-006#1	EDITOR	high	editor identification or note in third person
+jw-letters-1726-006#2	EDITOR	high	editor identification or note in third person
+jw-letters-1727-001#0	EDITOR	high	editor identification or note in third person
+jw-letters-1727-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1727-005#0	EDITOR	high	editor identification or note in third person
+jw-letters-1727-005#3	EDITOR	high	note on manuscript tear
+jw-letters-1729-000#1	EDITOR	high	editor identification or note in third person
+jw-letters-1729-000#2	EDITOR	high	translation of Wesley's Latin
+jw-letters-1730-003#1	EDITOR	high	editor identification or note in third person
+jw-letters-1730-007#0	EDITOR	high	editor identification or note in third person
+jw-letters-1730-010#0	EDITOR	high	editor identification or note in third person
+jw-letters-1730-011#2	EDITOR	high	editor identification or note in third person
+jw-letters-1730-011#3	EDITOR	high	editor identification or note in third person
+jw-letters-1731-009#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-011#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-011#2	EDITOR	high	editor identification or note in third person
+jw-letters-1731-013#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-015#1	EDITOR	high	editor identification or note in third person
+jw-letters-1731-017#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-019#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-023#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-024#1	EDITOR	high	editor identification or note in third person
+jw-letters-1731-028#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-033#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-038#1	EDITOR	high	editor identification or note in third person
+jw-letters-1731-039#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-043#2	EDITOR	high	editor identification or note in third person
+jw-letters-1731-046#1	EDITOR	high	translation of Wesley's Latin
+jw-letters-1731-047#0	EDITOR	high	editor identification or note in third person
+jw-letters-1731-049#0	EDITOR	high	editor identification or note in third person
+jw-letters-1732-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1732-004#0	EDITOR	high	editor identification or note in third person
+jw-letters-1732-009#0	EDITOR	high	editor identification or note in third person
+jw-letters-1733-008#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-013#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-015#0	EDITOR	low	dateline supplied by editor
+jw-letters-1734-017#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-021#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-021#1	EDITOR	high	editor identification or note in third person
+jw-letters-1734-023#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-024#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-028#0	EDITOR	high	editor identification or note in third person
+jw-letters-1734-028#1	EDITOR	high	editor identification or note in third person
+jw-letters-1735-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1735-003#0	EDITOR	high	editor identification or note in third person
+jw-letters-1735-004#1	EDITOR	high	editor identification or note in third person
+jw-letters-1735-006#0	EDITOR	high	editor identification or note in third person
+jw-letters-1735-012#0	EDITOR	high	editor identification or note in third person
+jw-letters-1736-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1736-005#0	EDITOR	high	translation of Wesley's Latin
+jw-letters-1736-005#1	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-005#2	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-005#3	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-005#4	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-005#5	EDITOR	high	editor identification or note in third person
+jw-letters-1736-005#6	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-006#1	EDITOR	high	editor identification or note in third person
+jw-letters-1736-006#2	EDITOR	high	editor identification or note in third person
+jw-letters-1736-010#0	EDITOR	high	editor identification or note in third person
+jw-letters-1736-013#0	EDITOR	high	editor identification or note in third person
+jw-letters-1736-013#2	EDITOR	high	translation of Wesley's Greek
+jw-letters-1736-017#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-005#1	EDITOR	high	editor identification or note in third person
+jw-letters-1738-006#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-007#2	EDITOR	high	editor identification or note in third person
+jw-letters-1738-014#1	EDITOR	low	dateline supplied by editor
+jw-letters-1738-019#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-019#1	EDITOR	high	editor identification or note in third person
+jw-letters-1738-021#1	EDITOR	high	editor identification or note in third person
+jw-letters-1738-023#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-023#2	EDITOR	high	editor identification or note in third person
+jw-letters-1738-024#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-027#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-036#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-036#1	EDITOR	high	editor identification or note in third person
+jw-letters-1738-036#2	EDITOR	high	editor identification or note in third person
+jw-letters-1738-041#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-041#1	EDITOR	high	editor identification or note in third person
+jw-letters-1738-043#0	EDITOR	high	editor identification or note in third person
+jw-letters-1738-046#1	EDITOR	high	editor identification or note in third person
+jw-letters-1739-001#0	EDITOR	high	editor identification or note in third person
+jw-letters-1739-001#1	EDITOR	high	editor identification or note in third person
+jw-letters-1739-001#3	SUPPLY	low	month supplied in Wesley's dateline
+jw-letters-1739-005#0	EDITOR	low	place gloss on Mr. Score's
+jw-letters-1739-015#1	EDITOR	high	manuscript note
+jw-letters-1739-018#1	EDITOR	high	editor identification or note in third person
+jw-letters-1739-019#4	EDITOR	high	editor identification or note in third person
+jw-letters-1739-026#0	EDITOR	high	editor identification or note in third person
+jw-letters-1739-035#3	EDITOR	high	editor identification or note in third person
+jw-letters-1739-041#1	EDITOR	high	editor identification or note in third person
+jw-letters-1739-042#0	EDITOR	high	manuscript note
+jw-letters-1739-047#1	EDITOR	high	editor identification or note in third person
+jw-letters-1739-052#0	EDITOR	high	editor identification or note in third person
+jw-letters-1739-052#2	EDITOR	low	date gloss supplied by editor
+jw-letters-1739-063#0	EDITOR	high	editor identification or note in third person
+jw-letters-1740-000#2	EDITOR	high	editor identification or note in third person
+jw-letters-1740-003#1	EDITOR	low	dateline supplied by editor
+jw-letters-1740-006#0	WESLEY	high	Wesley's own bracketed aside in letter to Moravians
+jw-letters-1740-006#1	WESLEY	high	Wesley's own reply bracketed in Moravian letter
+jw-letters-1740-007#0	WESLEY	high	Wesley's own reply bracketed in Moravian letter
+jw-letters-1740-007#1	EDITOR	high	editor identification or note in third person
+jw-letters-1740-007#2	EDITOR	high	editor identification or note in third person
+jw-letters-1740-008#1	WESLEY	low	Wesley's own summary of the Moravian answer
+jw-letters-1740-010#0	WESLEY	high	Wesley's own reply quoting Moravian definition
+jw-letters-1741-008#0	EDITOR	high	editor identification or note in third person
+jw-letters-1742-001#2	SUPPLY	low	editorial restoration of missing words
+jw-letters-1742-001#3	SUPPLY	low	editorial restoration of missing words
+jw-letters-1742-001#4	EDITOR	high	editor identification or note in third person
+jw-letters-1742-001#5	SUPPLY	low	restored words in Wesley's sentence
+jw-letters-1742-002#0	EDITOR	high	editor identification or note in third person
+jw-letters-1742-004#0	EDITOR	high	editor identification or note in third person
+jw-letters-1744-001#1	SUPPLY	low	month supplied in dateline
+jw-letters-1744-002#1	WESLEY	low	Wesley's own footnote marked (Wesley)
+jw-letters-1744-005#1	EDITOR	low	dateline supplied by editor
+jw-letters-1744-006#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-007#0	WESLEY	low	Wesley's own footnote marked (Wesley)
+jw-letters-1745-032#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-036#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-038#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-045#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-045#1	EDITOR	high	editor identification or note in third person
+jw-letters-1745-052#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-052#1	EDITOR	high	editor identification or note in third person
+jw-letters-1745-053#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-053#3	EDITOR	high	editor identification or note in third person
+jw-letters-1745-053#4	EDITOR	high	editor identification or note in third person
+jw-letters-1745-054#2	EDITOR	high	editor identification or note in third person
+jw-letters-1745-055#2	SUPPLY	low	month supplied in dateline
+jw-letters-1745-068#0	EDITOR	high	editor identification or note in third person
+jw-letters-1745-069#1	EDITOR	high	editor identification or note in third person
+jw-letters-1745-070#1	EDITOR	high	editor identification or note in third person
+jw-letters-1745-079#0	WESLEY	low	Augustine passage quoted in Wesley's letter
+jw-letters-1746-000#1	EDITOR	high	editor identification or note in third person
+jw-letters-1746-000#2	EDITOR	high	editor identification or note in third person
+jw-letters-1746-031#0	EDITOR	high	editor identification or note in third person
+jw-letters-1746-083#0	EDITOR	high	editor identification or note in third person
+jw-letters-1746-099#2	EDITOR	high	editor identification or note in third person
+jw-letters-1746-100#0	EDITOR	high	editor identification or note in third person
+jw-letters-1746-103#2	EDITOR	high	editor identification or note in third person
+jw-letters-1746-104#0	EDITOR	high	editor identification or note in third person
+jw-letters-1746-108#0	WESLEY	low	Wesley's own footnote marked (Wesley)
+jw-letters-1746-109#1	EDITOR	high	editor identification or note in third person
+jw-letters-1747-001#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-010#1	EDITOR	high	editor identification or note in third person
+jw-letters-1747-011#4	EDITOR	high	editor identification or note in third person
+jw-letters-1747-025#0	WESLEY	low	Wesley's own note marked (Wesley)
+jw-letters-1747-029#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-031#1	EDITOR	high	editor identification or note in third person
+jw-letters-1747-034#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-035#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-037#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-040#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-043#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-044#0	EDITOR	high	editor identification or note in third person
+jw-letters-1747-049#0	SUPPLY	low	place supplied in Wesley's dateline
+jw-letters-1748-013#2	EDITOR	high	editor identification or note in third person
+jw-letters-1748-016#0	EDITOR	high	editor identification or note in third person
+jw-letters-1748-019#1	EDITOR	high	editor identification or note in third person
+jw-letters-1748-022#0	EDITOR	high	editor identification or note in third person
+jw-letters-1748-025#0	EDITOR	high	editor identification or note in third person
+jw-letters-1748-079#0	EDITOR	high	editor identification or note in third person
+jw-letters-1748-082#0	WESLEY	low	Wesley's own later footnote to Plain Account
+jw-letters-1748-083#0	WESLEY	low	Wesley's own later footnote dated 1772
+jw-letters-1748-084#0	WESLEY	low	Wesley's own later footnote dated 1772
+jw-letters-1749-004#0	EDITOR	low	original Latin cited by editor
+jw-letters-1749-009#0	EDITOR	low	original Latin cited by editor
+jw-letters-1749-011#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-034#0	EDITOR	low	original Greek cited by editor
+jw-letters-1749-034#1	EDITOR	low	original Latin cited by editor
+jw-letters-1749-036#0	EDITOR	low	original Greek cited by editor
+jw-letters-1749-036#1	EDITOR	low	original Greek cited by editor
+jw-letters-1749-054#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-060#0	EDITOR	low	original Latin cited by editor
+jw-letters-1749-060#1	EDITOR	low	original Latin cited by editor
+jw-letters-1749-064#0	EDITOR	low	original Latin cited by editor
+jw-letters-1749-066#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-077#0	EDITOR	low	original Greek cited by editor
+jw-letters-1749-093#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-095#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-096#0	EDITOR	high	editor identification or note in third person
+jw-letters-1749-100#2	EDITOR	high	editor identification or note in third person
+jw-letters-1750-000#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-003#3	EDITOR	high	editor identification or note in third person
+jw-letters-1750-010#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-021#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-021#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-021#3	EDITOR	high	editor identification or note in third person
+jw-letters-1750-026#1	SUPPLY	low	month supplied in dateline
+jw-letters-1750-026#2	EDITOR	high	editor identification or note in third person
+jw-letters-1750-027#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-028#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-028#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-042#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-048#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-049#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-049#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-055#1	EDITOR	low	dateline supplied by editor
+jw-letters-1750-056#1	EDITOR	low	dateline supplied by editor
+jw-letters-1750-057#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-059#0	EDITOR	high	editor identification or note in third person
+jw-letters-1750-059#1	EDITOR	high	editor identification or note in third person
+jw-letters-1750-059#2	EDITOR	high	editor identification or note in third person
+jw-letters-1750-065#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-000#2	EDITOR	high	editor identification or note in third person
+jw-letters-1751-003#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-004#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-004#1	EDITOR	high	editor identification or note in third person
+jw-letters-1751-005#1	EDITOR	low	dateline supplied by editor
+jw-letters-1751-006#2	EDITOR	high	editor identification or note in third person
+jw-letters-1751-007#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-007#1	EDITOR	high	editor identification or note in third person
+jw-letters-1751-008#0	SUPPLY	low	place supplied in dateline
+jw-letters-1751-008#2	SUPPLY	low	place supplied in dateline
+jw-letters-1751-008#3	SUPPLY	low	place supplied in dateline
+jw-letters-1751-008#4	SUPPLY	low	place supplied in dateline
+jw-letters-1751-011#1	SUPPLY	low	place supplied in dateline
+jw-letters-1751-013#0	EDITOR	low	dateline supplied by editor
+jw-letters-1751-013#3	SUPPLY	low	place supplied in dateline
+jw-letters-1751-014#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-014#1	EDITOR	high	editor identification or note in third person
+jw-letters-1751-030#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-035#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-035#1	EDITOR	high	editor identification or note in third person
+jw-letters-1751-037#0	EDITOR	high	editor identification or note in third person
+jw-letters-1751-040#0	EDITOR	high	editor identification or note in third person

@@ -894,3 +894,14 @@ ul.plain-index li {
     border-radius: 4px;
     padding: 0.1rem 0.4rem;
 }
+
+/* Editors' notes lifted out of the author's text (scripts/separate_editor_notes.py) */
+.ed-mark { font-size: 0.7em; line-height: 0; }
+.ed-mark a { text-decoration: none; color: #8a6d3b; padding: 0 0.1em; }
+.editor-notes { margin: 0.75rem 0 1.5rem; padding: 0.6rem 0.9rem; border-left: 3px solid #d8c9a3;
+  background: #faf6ec; font-size: 0.85rem; color: #555; }
+.editor-notes h3 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; margin: 0 0 0.4rem; color: #8a6d3b; }
+.editor-notes .ed-by { text-transform: none; letter-spacing: 0; font-weight: normal; color: #777; }
+.editor-notes ol { margin: 0; padding-left: 1.4rem; }
+.editor-notes li { margin: 0.2rem 0; }
+.editor-notes li a { text-decoration: none; color: #8a6d3b; }

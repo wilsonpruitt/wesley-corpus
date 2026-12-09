@@ -22,3 +22,6 @@ export/
 .wrangler/
 .venv-themes/
 chunked/swi_cache.db
+
+# Backups written by scripts/separate_editor_notes*.py
+chunked/*.bak-pre-editor-notes

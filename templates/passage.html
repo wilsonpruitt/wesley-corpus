@@ -23,7 +23,18 @@
   </div>
   {% endif %}
 
-  <div class="text">{{ passage.text | highlight(q) | safe }}</div>
+  <div class="text">{{ passage | with_editor_notes(q) }}</div>
+
+  {% if passage.editor_notes %}
+  <aside class="editor-notes">
+    <h3>Editor&rsquo;s notes <span class="ed-by">&mdash; not by {{ passage.author | replace("-", " ") | title }}; {{ passage.editor_notes[0].editor }}</span></h3>
+    <ol>
+      {% for n in passage.editor_notes %}
+      <li id="ed-{{ passage.id }}-{{ n.n }}" value="{{ n.n }}">{{ n.text }} <a href="#edm-{{ passage.id }}-{{ n.n }}" aria-label="Back to text">&#8617;</a></li>
+      {% endfor %}
+    </ol>
+  </aside>
+  {% endif %}
 
   <div style="margin-top:2rem; text-align:center;">
     <a href="/random" style="display:inline-block; padding:0.6rem 1.5rem; background:#2c3e50; color:#fff; text-decoration:none; border-radius:4px; font-size:1rem;">Random Passage &rarr;</a>

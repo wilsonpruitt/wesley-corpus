@@ -193,6 +193,40 @@ def nl2br(text: str):
 
 templates.env.filters["nl2br"] = nl2br
 
+
+def with_editor_notes(passage: dict, query: str = "", breaks: bool = False):
+    """Render passage text with numbered markers where editors' notes were
+    lifted out (scripts/separate_editor_notes.py). The notes themselves are
+    listed below the text by the template; they are never part of `text`,
+    so search, quotation and the SWI see only the author's words."""
+    import html
+    from markupsafe import Markup
+    text = passage.get("text", "") or ""
+    notes = passage.get("editor_notes") or []
+    pid = html.escape(passage.get("id", ""), quote=True)
+
+    def seg(s: str) -> str:
+        out = html.escape(s)
+        for term in (query or "").split():
+            if len(term) >= 2:
+                out = re.sub(re.escape(html.escape(term)), lambda m: f"<mark>{m.group()}</mark>", out, flags=re.I)
+        return out.replace("\n", "<br>\n") if breaks else out
+
+    parts, prev = [], 0
+    for note in sorted(notes, key=lambda n: (n["at"], n["n"])):
+        at = max(prev, min(int(note["at"]), len(text)))
+        while at > prev and text[at - 1] == " ":
+            at -= 1  # sit the marker against the preceding word
+        parts.append(seg(text[prev:at]))
+        parts.append(f'<sup class="ed-mark"><a href="#ed-{pid}-{note["n"]}" '
+                     f'id="edm-{pid}-{note["n"]}" title="Editor\'s note">{note["n"]}</a></sup>')
+        prev = at
+    parts.append(seg(text[prev:]))
+    return Markup("".join(parts))
+
+
+templates.env.filters["with_editor_notes"] = with_editor_notes
+
 # One translation, one home: where the same text is published as a reading edition
 # elsewhere, that page is canonical and this one links to it. (Christian Library is
 # home for texts it carries; decided 2026-12-03.)

@@ -99,7 +99,17 @@
       {% endfor %}
     {% else %}
       {% for p in passages %}
-      <p id="p{{ loop.index0 }}" class="work-para">{{ p.text | nl2br }}</p>
+      <p id="p{{ loop.index0 }}" class="work-para">{{ p | with_editor_notes("", true) }}</p>
+      {% if p.editor_notes %}
+      <aside class="editor-notes">
+        <h3>Editor&rsquo;s notes <span class="ed-by">&mdash; {{ p.editor_notes[0].editor }}</span></h3>
+        <ol>
+          {% for n in p.editor_notes %}
+          <li id="ed-{{ p.id }}-{{ n.n }}" value="{{ n.n }}">{{ n.text }} <a href="#edm-{{ p.id }}-{{ n.n }}" aria-label="Back to text">&#8617;</a></li>
+          {% endfor %}
+        </ol>
+      </aside>
+      {% endif %}
       {% endfor %}
     {% endif %}
   </div>
