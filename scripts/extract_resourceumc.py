@@ -34,12 +34,25 @@ BOILERPLATE = ["Acknowledgements", "Acknowlegements", "Edited by",
                "Wesley Center for Applied", "Christian Classics Ethereal"]
 
 
+EMPHASIS = False   # --emphasis: keep <em>/<i> as *...* (step 0b, 2026-12-10)
+
+
 def clean_inner(inner: str) -> str:
+    if EMPHASIS:
+        inner = re.sub(r"<(em|i)\b[^>]*>", "\x01", inner, flags=re.I)
+        inner = re.sub(r"</(em|i)>", "\x02", inner, flags=re.I)
     inner = re.sub(r"<br\s*/?>", "\x00", inner, flags=re.I)
     inner = re.sub(r"<[^>]+>", "", inner)
     inner = html.unescape(inner)
     inner = re.sub(r"\s+", " ", inner)
     inner = re.sub(r"\s*\x00\s*", "\n", inner)
+    if EMPHASIS:
+        inner = re.sub(r"\x01(\s+)", "\\1\x01", inner)           # keep spaces outside the markers
+        inner = re.sub(r"(\s+)\x02", "\x02\\1", inner)
+        inner = re.sub(r"\x01\x02|\x02\x01", "", inner)          # empty / adjacent spans
+        inner = re.sub(r"\x01([^\x02]*)\x02",                     # close+reopen a span at each line break
+                       lambda m: "\x01" + m.group(1).replace("\n", "\x02\n\x01") + "\x02", inner)
+        inner = inner.replace("\x01", "*").replace("\x02", "*")
     return inner.strip()
 
 
@@ -119,8 +132,10 @@ def extract(raw: str, jackson=None):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--jackson", type=int)
+    ap.add_argument("--emphasis", action="store_true")
     ap.add_argument("file", nargs="?")
     a = ap.parse_args()
+    EMPHASIS = a.emphasis
     raw = open(a.file).read() if a.file else sys.stdin.read()
     paras, notes = extract(raw, a.jackson)
     for n in notes:
