@@ -78,9 +78,40 @@ def splice(path, tgts, new):
     return out
 
 
+def update_scripture(tgts, old_ids, new_clean):
+    # scripture index + references: drop the old passage ids, add refs from the NEW cleaned text
+    old_set = {i for v in old_ids.values() for i in v}
+    idx = json.load(open(FILES["index"]))
+    for book in list(idx):
+        for ch in list(idx[book]):
+            idx[book][ch] = [e for e in idx[book][ch] if e["passage_id"] not in old_set]
+            if not idx[book][ch]: del idx[book][ch]
+        if not idx[book]: del idx[book]
+    rows_new = []
+    for sid in tgts:
+        for p in new_clean[sid]:
+            for r in extract_scripture_references(p["text"]):
+                v = (f"{r['verse_start']}-{r['verse_end']}" if r["verse_start"] != r["verse_end"] else str(r["verse_start"]))
+                idx.setdefault(r["book"], {}).setdefault(str(r["chapter"]), []).append(
+                    {"passage_id": p["id"], "source_title": p["source_title"], "author": p["author"], "verses": v})
+                rows_new.append({"passage_id": p["id"], "reference": r["full_reference"], "book": r["book"],
+                                 "chapter": r["chapter"], "verse_start": r["verse_start"], "verse_end": r["verse_end"],
+                                 "source_title": p["source_title"], "author": p["author"]})
+    open(FILES["index"], "w").write(json.dumps(idx, indent=2))
+    with open(FILES["refs"], newline="") as fh:
+        rd = csv.DictReader(fh); cols = rd.fieldnames; rows = [r for r in rd if r["passage_id"] not in old_set]
+    rows += rows_new
+    with open(FILES["refs"], "w", newline="") as fh:
+        w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rows)
+    print(f"scripture index/refs updated: refs +{len(rows_new)}")
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--jackson", type=int, nargs="+", required=True)
-    ap.add_argument("--dry-run", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--index-only", action="store_true",
+                    help="passages already spliced: rebuild index+refs from the *.bak-pre-sermon-repair backups")
+    a = ap.parse_args()
     tgts = targets(a.jackson)
     old_meta, old_ids = {}, {}
     for line in read_lines(FILES["passages"]):
@@ -88,6 +119,15 @@ def main():
         if d["source_id"] in tgts:
             old_meta.setdefault(d["source_id"], d); old_ids.setdefault(d["source_id"], []).append(d["id"])
     assert set(old_meta) == set(tgts), f"no existing passages for {set(tgts) - set(old_meta)}"
+    if a.index_only:                                  # old ids from the backup, new passages from the live file
+        old_ids = {}
+        for line in read_lines(str(FILES["passages"]) + TAG):
+            d = json.loads(line)
+            if d["source_id"] in tgts: old_ids.setdefault(d["source_id"], []).append(d["id"])
+        new_clean = {sid: [json.loads(l) for l in read_lines(FILES["cleaned"]) if json.loads(l)["source_id"] == sid] for sid in tgts}
+        FILES["index"], FILES["refs"] = FILES["index"], FILES["refs"]
+        shutil.copy2(str(FILES["index"]) + TAG, FILES["index"]); shutil.copy2(str(FILES["refs"]) + TAG, FILES["refs"])
+        update_scripture(tgts, old_ids, new_clean); return
     new_raw, new_clean = build(tgts, old_meta, False), build(tgts, old_meta, True)
 
     before = {}
@@ -105,31 +145,8 @@ def main():
         open(FILES[k], "w", encoding="utf-8").write("\n".join(lines) + "\n")
         assert [l for l in lines if json.loads(l)["source_id"] not in tgts] == before[k], f"{k}: other lines changed"
 
-    # scripture index + references: drop the old passage ids, add refs from the NEW cleaned text
-    old_set = {i for v in old_ids.values() for i in v}
-    idx = json.load(open(FILES["index"]))
-    for book in list(idx):
-        for ch in list(idx[book]):
-            idx[book][ch] = [e for e in idx[book][ch] if e["passage_id"] not in old_set]
-            if not idx[book][ch]: del idx[book][ch]
-        if not idx[book]: del idx[book]
-    rows_new = []
-    for sid in tgts:
-        for p in new_clean[sid]:
-            for r in extract_scripture_references(p["text"]):
-                v = (f"{r['verse_start']}-{r['verse_end']}" if r["verse_start"] != r["verse_end"] else str(r["verse_start"]))
-                idx.setdefault(r["book"], {}).setdefault(r["chapter"], []).append(
-                    {"passage_id": p["id"], "source_title": p["source_title"], "author": p["author"], "verses": v})
-                rows_new.append({"passage_id": p["id"], "reference": r["full_reference"], "book": r["book"],
-                                 "chapter": r["chapter"], "verse_start": r["verse_start"], "verse_end": r["verse_end"],
-                                 "source_title": p["source_title"], "author": p["author"]})
-    open(FILES["index"], "w").write(json.dumps(idx, indent=2))
-    with open(FILES["refs"], newline="") as fh:
-        rd = csv.DictReader(fh); cols = rd.fieldnames; rows = [r for r in rd if r["passage_id"] not in old_set]
-    rows += rows_new
-    with open(FILES["refs"], "w", newline="") as fh:
-        w = csv.DictWriter(fh, fieldnames=cols); w.writeheader(); w.writerows(rows)
-    print(f"spliced {len(tgts)} sermons; scripture refs +{len(rows_new)}; backups: *{TAG}")
+    update_scripture(tgts, old_ids, new_clean)
+    print(f"spliced {len(tgts)} sermons; backups: *{TAG}")
 
 
 if __name__ == "__main__":

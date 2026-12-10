@@ -378,6 +378,12 @@
         "passage_id": "jw-notes-ot-1chr-016",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "42"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "22"
       }
     ],
     "17": [
@@ -1553,14 +1559,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "35"
       }
-    ],
-    "16": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "22"
-      }
     ]
   },
   "1 Corinthians": {
@@ -2028,6 +2026,18 @@
         "passage_id": "jw-notes-nt-1cor-010",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "33"
+      },
+      {
+        "passage_id": "jw-means-of-grace-012",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "16"
+      },
+      {
+        "passage_id": "jw-sermon-040-016",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
       }
     ],
     "11": [
@@ -2210,6 +2220,18 @@
         "passage_id": "jw-notes-nt-1cor-011",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "33"
+      },
+      {
+        "passage_id": "jw-means-of-grace-011",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "23"
+      },
+      {
+        "passage_id": "jw-means-of-grace-011",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "28"
       }
     ],
     "12": [
@@ -2496,6 +2518,12 @@
         "passage_id": "jw-notes-nt-1cor-013",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "13"
+      },
+      {
+        "passage_id": "jw-sermon-040-003",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "12"
       }
     ],
     "14": [
@@ -4198,45 +4226,7 @@
         "passage_id": "jw-notes-nt-1cor-009",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "27"
-      }
-    ],
-    "11": [
-      {
-        "passage_id": "jw-means-of-grace-011",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "23"
       },
-      {
-        "passage_id": "jw-means-of-grace-011",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "28"
-      }
-    ],
-    "10": [
-      {
-        "passage_id": "jw-means-of-grace-012",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "16"
-      },
-      {
-        "passage_id": "jw-sermon-040-016",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      }
-    ],
-    "13": [
-      {
-        "passage_id": "jw-sermon-040-003",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "12"
-      }
-    ],
-    "9": [
       {
         "passage_id": "jw-sermon-040-016",
         "source_title": "Christian Perfection",
@@ -4336,6 +4326,54 @@
         "passage_id": "jw-notes-nt-1john-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "10"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "10"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "10-8"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8-10"
+      },
+      {
+        "passage_id": "jw-sermon-040-022",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7-10"
+      },
+      {
+        "passage_id": "jw-sermon-040-027",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-040-027",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
+      },
+      {
+        "passage_id": "jw-sermon-040-027",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "2": [
@@ -4560,6 +4598,60 @@
         "passage_id": "jw-notes-nt-1john-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "29"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "20"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "20"
+      },
+      {
+        "passage_id": "jw-sermon-040-007",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "12"
+      },
+      {
+        "passage_id": "jw-sermon-040-007",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13-14"
+      },
+      {
+        "passage_id": "jw-sermon-040-007",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
+      },
+      {
+        "passage_id": "jw-sermon-040-022",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1-2"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13-14"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "2"
+      },
+      {
+        "passage_id": "jw-free-grace-020",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "1-2"
       }
     ],
     "3": [
@@ -4844,6 +4936,48 @@
         "passage_id": "jw-notes-nt-1john-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "24"
+      },
+      {
+        "passage_id": "jw-catholic-spirit-001",
+        "source_title": "Catholic Spirit",
+        "author": "john-wesley",
+        "verses": "11"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
+      },
+      {
+        "passage_id": "jw-sermon-040-009",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8-9"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
+      },
+      {
+        "passage_id": "jw-sermon-040-022",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7-10"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "3"
       }
     ],
     "4": [
@@ -4972,6 +5106,12 @@
         "passage_id": "jw-notes-nt-1john-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-sermon-040-026",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "17"
       }
     ],
     "5": [
@@ -5202,53 +5342,7 @@
         "passage_id": "jw-notes-nt-1john-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-catholic-spirit-001",
-        "source_title": "Catholic Spirit",
-        "author": "john-wesley",
-        "verses": "11"
       },
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      },
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      },
-      {
-        "passage_id": "jw-sermon-040-009",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8-9"
-      },
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      },
-      {
-        "passage_id": "jw-sermon-040-022",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7-10"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "3"
-      }
-    ],
-    "5": [
       {
         "passage_id": "jw-sermon-040-001",
         "source_title": "Christian Perfection",
@@ -5290,120 +5384,6 @@
         "source_title": "A Call to Backsliders",
         "author": "john-wesley",
         "verses": "16"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "20"
-      },
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "20"
-      },
-      {
-        "passage_id": "jw-sermon-040-007",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "12"
-      },
-      {
-        "passage_id": "jw-sermon-040-007",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13-14"
-      },
-      {
-        "passage_id": "jw-sermon-040-007",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      },
-      {
-        "passage_id": "jw-sermon-040-022",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1-2"
-      },
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13-14"
-      },
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "2"
-      },
-      {
-        "passage_id": "jw-free-grace-020",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "1-2"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8"
-      },
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "10"
-      },
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "10-8"
-      },
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8-10"
-      },
-      {
-        "passage_id": "jw-sermon-040-022",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7-10"
-      },
-      {
-        "passage_id": "jw-sermon-040-027",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "5"
-      },
-      {
-        "passage_id": "jw-sermon-040-027",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      },
-      {
-        "passage_id": "jw-sermon-040-027",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-026",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "17"
       }
     ]
   },
@@ -8220,6 +8200,12 @@
         "passage_id": "jw-notes-ot-1kgs-008",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "66"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "46"
       }
     ],
     "9": [
@@ -8294,14 +8280,6 @@
         "passage_id": "jw-notes-ot-1kgs-009",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "28"
-      }
-    ],
-    "8": [
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "46"
       }
     ]
   },
@@ -8528,6 +8506,36 @@
         "passage_id": "jw-notes-nt-1pet-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "24"
+      },
+      {
+        "passage_id": "jw-sermon-040-015",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9-10"
+      },
+      {
+        "passage_id": "jw-sermon-040-015",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "12"
+      },
+      {
+        "passage_id": "jw-sermon-040-015",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
+      },
+      {
+        "passage_id": "jw-sermon-040-015",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
+      },
+      {
+        "passage_id": "jw-free-grace-010",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "2"
       }
     ],
     "2": [
@@ -8814,6 +8822,12 @@
         "passage_id": "jw-notes-nt-1pet-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "22"
+      },
+      {
+        "passage_id": "jw-sermon-040-005",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
       }
     ],
     "4": [
@@ -8948,6 +8962,12 @@
         "passage_id": "jw-notes-nt-1pet-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "19"
+      },
+      {
+        "passage_id": "jw-sermon-040-009",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1-2"
       }
     ],
     "5": [
@@ -9016,54 +9036,6 @@
         "passage_id": "jw-notes-nt-1pet-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "13"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-005",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-009",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1-2"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-015",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9-10"
-      },
-      {
-        "passage_id": "jw-sermon-040-015",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "12"
-      },
-      {
-        "passage_id": "jw-sermon-040-015",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      },
-      {
-        "passage_id": "jw-sermon-040-015",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      },
-      {
-        "passage_id": "jw-free-grace-010",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "2"
       }
     ]
   },
@@ -12674,6 +12646,12 @@
         "passage_id": "jw-notes-nt-1tim-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "15"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "6"
       }
     ],
     "3": [
@@ -12834,6 +12812,12 @@
         "passage_id": "jw-notes-nt-1tim-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "16"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "10"
       }
     ],
     "5": [
@@ -13096,22 +13080,6 @@
         "passage_id": "jw-notes-nt-1tim-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "20"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "10"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "6"
       }
     ]
   },
@@ -21294,6 +21262,18 @@
         "passage_id": "jw-notes-nt-acts-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "25"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "4"
       }
     ],
     "10": [
@@ -21500,6 +21480,12 @@
         "passage_id": "jw-notes-nt-acts-010",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "48"
+      },
+      {
+        "passage_id": "jw-free-grace-010",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "34"
       }
     ],
     "11": [
@@ -22290,6 +22276,18 @@
         "passage_id": "jw-notes-nt-acts-015",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "40"
+      },
+      {
+        "passage_id": "jw-sermon-040-016",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "39"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
       }
     ],
     "16": [
@@ -22606,6 +22604,18 @@
         "passage_id": "jw-notes-nt-acts-017",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "34"
+      },
+      {
+        "passage_id": "jw-means-of-grace-009",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "11-12"
+      },
+      {
+        "passage_id": "jw-free-grace-019",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "30"
       }
     ],
     "18": [
@@ -23254,6 +23264,24 @@
         "passage_id": "jw-notes-nt-acts-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "47"
+      },
+      {
+        "passage_id": "jw-means-of-grace-000",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "44"
+      },
+      {
+        "passage_id": "jw-means-of-grace-000",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "42"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
       }
     ],
     "20": [
@@ -23466,6 +23494,18 @@
         "passage_id": "jw-notes-nt-acts-020",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "38"
+      },
+      {
+        "passage_id": "jw-sermon-040-000",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "26-27"
+      },
+      {
+        "passage_id": "jw-sermon-040-019",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "24"
       }
     ],
     "21": [
@@ -23996,6 +24036,12 @@
         "passage_id": "jw-notes-nt-acts-024",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "27"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "16"
       }
     ],
     "25": [
@@ -25789,98 +25835,6 @@
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "40"
       }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-means-of-grace-000",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "44"
-      },
-      {
-        "passage_id": "jw-means-of-grace-000",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "42"
-      },
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      }
-    ],
-    "17": [
-      {
-        "passage_id": "jw-means-of-grace-009",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "11-12"
-      },
-      {
-        "passage_id": "jw-free-grace-019",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "30"
-      }
-    ],
-    "20": [
-      {
-        "passage_id": "jw-sermon-040-000",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "26-27"
-      },
-      {
-        "passage_id": "jw-sermon-040-019",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "24"
-      }
-    ],
-    "24": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "16"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      },
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "4"
-      }
-    ],
-    "15": [
-      {
-        "passage_id": "jw-sermon-040-016",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "39"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      }
-    ],
-    "10": [
-      {
-        "passage_id": "jw-free-grace-010",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "34"
-      }
     ]
   },
   "Amos": {
@@ -26128,6 +26082,12 @@
         "passage_id": "jw-notes-ot-amos-003",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "15"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "4": [
@@ -26735,14 +26695,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "15"
       }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
     ]
   },
   "Colossians": {
@@ -26920,6 +26872,12 @@
         "passage_id": "jw-notes-nt-col-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "28"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "27"
       }
     ],
     "2": [
@@ -27048,6 +27006,12 @@
         "passage_id": "jw-notes-nt-col-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "23"
+      },
+      {
+        "passage_id": "jw-means-of-grace-016",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "20"
       }
     ],
     "3": [
@@ -27274,22 +27238,6 @@
         "passage_id": "jw-notes-nt-col-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "17"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-means-of-grace-016",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "20"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "27"
       }
     ]
   },
@@ -30870,6 +30818,12 @@
         "passage_id": "jw-notes-ot-deut-030",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "20"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "6"
       }
     ],
     "31": [
@@ -31270,6 +31224,12 @@
         "passage_id": "jw-notes-ot-deut-032",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "52"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
       }
     ],
     "33": [
@@ -32103,22 +32063,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "29"
       }
-    ],
-    "32": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      }
-    ],
-    "30": [
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "6"
-      }
     ]
   },
   "Ecclesiastes": {
@@ -32470,6 +32414,12 @@
         "passage_id": "jw-notes-ot-eccl-012",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "14"
+      },
+      {
+        "passage_id": "jw-sermon-040-005",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "2": [
@@ -33160,6 +33110,12 @@
         "passage_id": "jw-notes-ot-eccl-007",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "29"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "20"
       }
     ],
     "8": [
@@ -33345,22 +33301,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "17"
       }
-    ],
-    "12": [
-      {
-        "passage_id": "jw-sermon-040-005",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
-    ],
-    "7": [
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "20"
-      }
     ]
   },
   "Ephesians": {
@@ -33508,6 +33448,18 @@
         "passage_id": "jw-notes-nt-eph-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "23"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "4"
       }
     ],
     "2": [
@@ -33818,6 +33770,12 @@
         "passage_id": "jw-notes-nt-eph-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "16"
       }
     ],
     "4": [
@@ -34048,6 +34006,36 @@
         "passage_id": "jw-notes-nt-eph-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "32"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "19"
+      },
+      {
+        "passage_id": "jw-sermon-040-007",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "26"
+      },
+      {
+        "passage_id": "jw-sermon-138-000",
+        "source_title": "Sermon 138",
+        "author": "john-wesley",
+        "verses": "30"
       }
     ],
     "5": [
@@ -34242,6 +34230,12 @@
         "passage_id": "jw-notes-nt-eph-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "31"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "6"
       }
     ],
     "6": [
@@ -34424,71 +34418,7 @@
         "passage_id": "jw-notes-nt-eph-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "24"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "16"
-      }
-    ],
-    "5": [
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "6"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "19"
       },
-      {
-        "passage_id": "jw-sermon-040-007",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13"
-      },
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "26"
-      },
-      {
-        "passage_id": "jw-sermon-138-000",
-        "source_title": "Sermon 138",
-        "author": "john-wesley",
-        "verses": "30"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      },
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "4"
-      }
-    ],
-    "6": [
       {
         "passage_id": "jw-sermon-040-006",
         "source_title": "Christian Perfection",
@@ -35502,6 +35432,12 @@
         "passage_id": "jw-notes-ot-exod-014",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "31"
+      },
+      {
+        "passage_id": "jw-means-of-grace-015",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "10"
       }
     ],
     "15": [
@@ -35908,6 +35844,12 @@
         "passage_id": "jw-notes-ot-exod-019",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "16"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "4"
       }
     ],
     "2": [
@@ -38067,22 +38009,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "33"
       }
-    ],
-    "14": [
-      {
-        "passage_id": "jw-means-of-grace-015",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "10"
-      }
-    ],
-    "19": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "4"
-      }
     ]
   },
   "Ezekiel": {
@@ -39208,6 +39134,18 @@
         "passage_id": "jw-notes-ot-ezek-018",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "32"
+      },
+      {
+        "passage_id": "jw-free-grace-012",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "3-32"
+      },
+      {
+        "passage_id": "jw-free-grace-020",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "23"
       }
     ],
     "19": [
@@ -41204,6 +41142,12 @@
         "passage_id": "jw-notes-ot-ezek-033",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "31"
+      },
+      {
+        "passage_id": "jw-free-grace-020",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "11"
       }
     ],
     "34": [
@@ -41510,6 +41454,18 @@
         "passage_id": "jw-notes-ot-ezek-036",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "38"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "25"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "25"
       }
     ],
     "37": [
@@ -43143,42 +43099,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "8"
       }
-    ],
-    "36": [
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "25"
-      },
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "25"
-      }
-    ],
-    "18": [
-      {
-        "passage_id": "jw-free-grace-012",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "3-32"
-      },
-      {
-        "passage_id": "jw-free-grace-020",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "23"
-      }
-    ],
-    "33": [
-      {
-        "passage_id": "jw-free-grace-020",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "11"
-      }
     ]
   },
   "Ezra": {
@@ -44022,6 +43942,18 @@
         "passage_id": "jw-notes-nt-gal-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-sermon-040-016",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "11"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "20"
       }
     ],
     "3": [
@@ -44258,6 +44190,12 @@
         "passage_id": "jw-notes-nt-gal-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "29"
+      },
+      {
+        "passage_id": "jw-sermon-040-011",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "27"
       }
     ],
     "4": [
@@ -44500,6 +44438,30 @@
         "passage_id": "jw-notes-nt-gal-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "31"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "3"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "4"
+      },
+      {
+        "passage_id": "jw-sermon-040-013",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "5": [
@@ -44822,54 +44784,6 @@
         "passage_id": "jw-notes-nt-gal-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "17"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-011",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "27"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      },
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "3"
-      },
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "4"
-      },
-      {
-        "passage_id": "jw-sermon-040-013",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-sermon-040-016",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "11"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "20"
       }
     ]
   },
@@ -50814,6 +50728,18 @@
         "passage_id": "jw-notes-nt-heb-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "18"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "18"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "9"
       }
     ],
     "3": [
@@ -51022,6 +50948,12 @@
         "passage_id": "jw-notes-nt-heb-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "16"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
       }
     ],
     "5": [
@@ -51248,6 +51180,18 @@
         "passage_id": "jw-notes-nt-heb-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "20"
+      },
+      {
+        "passage_id": "jw-sermon-086-004",
+        "source_title": "A Call to Backsliders",
+        "author": "john-wesley",
+        "verses": "26-31"
+      },
+      {
+        "passage_id": "jw-sermon-086-004",
+        "source_title": "A Call to Backsliders",
+        "author": "john-wesley",
+        "verses": "4-6"
       }
     ],
     "7": [
@@ -51758,42 +51702,6 @@
         "passage_id": "jw-notes-nt-heb-009",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "28"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "18"
-      },
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "9"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      }
-    ],
-    "6": [
-      {
-        "passage_id": "jw-sermon-086-004",
-        "source_title": "A Call to Backsliders",
-        "author": "john-wesley",
-        "verses": "26-31"
-      },
-      {
-        "passage_id": "jw-sermon-086-004",
-        "source_title": "A Call to Backsliders",
-        "author": "john-wesley",
-        "verses": "4-6"
       }
     ]
   },
@@ -53164,6 +53072,12 @@
         "passage_id": "cw-duke-hymns-for-1745-001",
         "source_title": "Hymns for 1745",
         "verses": "20-21"
+      },
+      {
+        "passage_id": "jw-means-of-grace-014",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "8"
       }
     ],
     "27": [
@@ -53468,6 +53382,12 @@
         "passage_id": "jw-sermon-107-000",
         "source_title": "Sermon 107",
         "verses": "4"
+      },
+      {
+        "passage_id": "jw-sermon-040-003",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "20"
       }
     ],
     "50": [
@@ -53710,22 +53630,6 @@
         "verses": "6"
       }
     ],
-    "26": [
-      {
-        "passage_id": "jw-means-of-grace-014",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "8"
-      }
-    ],
-    "5": [
-      {
-        "passage_id": "jw-sermon-040-003",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "20"
-      }
-    ],
     "35": [
       {
         "passage_id": "jw-sermon-040-003",
@@ -53922,6 +53826,24 @@
         "passage_id": "jw-notes-nt-jas-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "27"
+      },
+      {
+        "passage_id": "jw-means-of-grace-008",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-026-017",
+        "source_title": "Upon Our Lord's Sermon on the Mount VI",
+        "author": "john-wesley",
+        "verses": "12-13"
+      },
+      {
+        "passage_id": "jw-free-grace-020",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "5"
       }
     ],
     "2": [
@@ -54148,6 +54070,24 @@
         "passage_id": "jw-notes-nt-jas-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "18"
+      },
+      {
+        "passage_id": "jw-sermon-040-020",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "2"
+      },
+      {
+        "passage_id": "jw-sermon-040-020",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
+      },
+      {
+        "passage_id": "jw-sermon-040-020",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
       }
     ],
     "4": [
@@ -54258,6 +54198,12 @@
         "passage_id": "jw-notes-nt-jas-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "17"
+      },
+      {
+        "passage_id": "jw-means-of-grace-008",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "2"
       }
     ],
     "5": [
@@ -54398,54 +54344,6 @@
         "passage_id": "jw-notes-nt-jas-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "20"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-means-of-grace-008",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "2"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-means-of-grace-008",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "5"
-      },
-      {
-        "passage_id": "jw-sermon-026-017",
-        "source_title": "Upon Our Lord's Sermon on the Mount VI",
-        "author": "john-wesley",
-        "verses": "12-13"
-      },
-      {
-        "passage_id": "jw-free-grace-020",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "5"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-020",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "2"
-      },
-      {
-        "passage_id": "jw-sermon-040-020",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      },
-      {
-        "passage_id": "jw-sermon-040-020",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
       }
     ]
   },
@@ -56564,6 +56462,12 @@
         "passage_id": "jw-notes-ot-jer-035",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "19"
+      },
+      {
+        "passage_id": "jw-catholic-spirit-002",
+        "source_title": "Catholic Spirit",
+        "author": "john-wesley",
+        "verses": "3-10"
       }
     ],
     "36": [
@@ -58428,14 +58332,6 @@
         "passage_id": "jw-notes-ot-jer-009",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "24"
-      }
-    ],
-    "35": [
-      {
-        "passage_id": "jw-catholic-spirit-002",
-        "source_title": "Catholic Spirit",
-        "author": "john-wesley",
-        "verses": "3-10"
       }
     ]
   },
@@ -60330,6 +60226,18 @@
         "passage_id": "jw-notes-ot-job-026",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "14"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "14"
+      },
+      {
+        "passage_id": "jw-sermon-040-002",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "27": [
@@ -63233,20 +63141,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "35"
       }
-    ],
-    "26": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "14"
-      },
-      {
-        "passage_id": "jw-sermon-040-002",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
     ]
   },
   "Joel": {
@@ -63930,6 +63824,12 @@
         "passage_id": "jw-notes-nt-john-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "51"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "29"
       }
     ],
     "10": [
@@ -64670,6 +64570,18 @@
         "passage_id": "jw-notes-nt-john-013",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "38"
+      },
+      {
+        "passage_id": "jw-catholic-spirit-001",
+        "source_title": "Catholic Spirit",
+        "author": "john-wesley",
+        "verses": "34-35"
+      },
+      {
+        "passage_id": "jw-sermon-040-002",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "14": [
@@ -66516,6 +66428,18 @@
         "passage_id": "jw-notes-nt-john-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "52"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "34"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "42"
       }
     ],
     "5": [
@@ -66758,6 +66682,18 @@
         "passage_id": "jw-notes-nt-john-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "46"
+      },
+      {
+        "passage_id": "jw-means-of-grace-009",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "39"
+      },
+      {
+        "passage_id": "jw-free-grace-012",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "40"
       }
     ],
     "6": [
@@ -67248,6 +67184,24 @@
         "passage_id": "jw-notes-nt-john-007",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "53"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "38"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "39"
+      },
+      {
+        "passage_id": "jw-free-grace-019",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "37"
       }
     ],
     "8": [
@@ -67520,6 +67474,12 @@
         "passage_id": "jw-notes-nt-john-008",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "59"
+      },
+      {
+        "passage_id": "jw-sermon-040-021",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "11"
       }
     ],
     "9": [
@@ -67666,84 +67626,6 @@
         "passage_id": "jw-notes-nt-john-009",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "41"
-      }
-    ],
-    "5": [
-      {
-        "passage_id": "jw-means-of-grace-009",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "39"
-      },
-      {
-        "passage_id": "jw-free-grace-012",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "40"
-      }
-    ],
-    "13": [
-      {
-        "passage_id": "jw-catholic-spirit-001",
-        "source_title": "Catholic Spirit",
-        "author": "john-wesley",
-        "verses": "34-35"
-      },
-      {
-        "passage_id": "jw-sermon-040-002",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
-    ],
-    "7": [
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "38"
-      },
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "39"
-      },
-      {
-        "passage_id": "jw-free-grace-019",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "37"
-      }
-    ],
-    "8": [
-      {
-        "passage_id": "jw-sermon-040-021",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "11"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "34"
-      },
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "42"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "29"
       }
     ]
   },
@@ -78476,6 +78358,24 @@
         "passage_id": "jw-notes-nt-luke-011",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "52"
+      },
+      {
+        "passage_id": "jw-means-of-grace-007",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "13"
+      },
+      {
+        "passage_id": "jw-means-of-grace-007",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "5-7"
+      },
+      {
+        "passage_id": "jw-sermon-026-006",
+        "source_title": "Upon Our Lord's Sermon on the Mount VI",
+        "author": "john-wesley",
+        "verses": "2"
       }
     ],
     "12": [
@@ -79582,6 +79482,12 @@
         "passage_id": "jw-notes-nt-luke-018",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "35"
+      },
+      {
+        "passage_id": "jw-means-of-grace-008",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "1-5"
       }
     ],
     "19": [
@@ -81332,6 +81238,42 @@
         "passage_id": "jw-notes-nt-luke-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "47"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "40"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "40"
+      },
+      {
+        "passage_id": "jw-sermon-040-024",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "40"
+      },
+      {
+        "passage_id": "jw-sermon-040-024",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "29"
+      },
+      {
+        "passage_id": "jw-sermon-040-024",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "39"
+      },
+      {
+        "passage_id": "jw-sermon-040-024",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "40"
       }
     ],
     "7": [
@@ -81741,72 +81683,6 @@
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "62"
       }
-    ],
-    "11": [
-      {
-        "passage_id": "jw-means-of-grace-007",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "13"
-      },
-      {
-        "passage_id": "jw-means-of-grace-007",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "5-7"
-      },
-      {
-        "passage_id": "jw-sermon-026-006",
-        "source_title": "Upon Our Lord's Sermon on the Mount VI",
-        "author": "john-wesley",
-        "verses": "2"
-      }
-    ],
-    "18": [
-      {
-        "passage_id": "jw-means-of-grace-008",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "1-5"
-      }
-    ],
-    "6": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "40"
-      },
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "40"
-      },
-      {
-        "passage_id": "jw-sermon-040-024",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "40"
-      },
-      {
-        "passage_id": "jw-sermon-040-024",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "29"
-      },
-      {
-        "passage_id": "jw-sermon-040-024",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "39"
-      },
-      {
-        "passage_id": "jw-sermon-040-024",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "40"
-      }
     ]
   },
   "Malachi": {
@@ -82102,6 +81978,12 @@
         "passage_id": "jw-notes-ot-mal-003",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "18"
+      },
+      {
+        "passage_id": "jw-means-of-grace-000",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "4": [
@@ -82140,14 +82022,6 @@
         "passage_id": "jw-notes-ot-mal-004",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "6"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-means-of-grace-000",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "7"
       }
     ]
   },
@@ -82442,6 +82316,12 @@
         "passage_id": "jw-notes-nt-mark-010",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "50"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8"
       }
     ],
     "11": [
@@ -82760,6 +82640,18 @@
         "passage_id": "jw-notes-nt-mark-013",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "34"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "32"
+      },
+      {
+        "passage_id": "jw-sermon-040-004",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "5"
       }
     ],
     "14": [
@@ -83334,6 +83226,30 @@
         "passage_id": "jw-notes-nt-mark-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "34"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "6"
+      },
+      {
+        "passage_id": "jw-sermon-086-005",
+        "source_title": "A Call to Backsliders",
+        "author": "john-wesley",
+        "verses": "28-29"
+      },
+      {
+        "passage_id": "jw-sermon-086-015",
+        "source_title": "A Call to Backsliders",
+        "author": "john-wesley",
+        "verses": "29-30"
       }
     ],
     "4": [
@@ -83804,6 +83720,12 @@
         "passage_id": "jw-notes-nt-mark-007",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "36"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "21"
       }
     ],
     "8": [
@@ -84121,62 +84043,6 @@
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "50"
       }
-    ],
-    "13": [
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "32"
-      },
-      {
-        "passage_id": "jw-sermon-040-004",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "5"
-      }
-    ],
-    "10": [
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8"
-      }
-    ],
-    "7": [
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "21"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "5"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "6"
-      },
-      {
-        "passage_id": "jw-sermon-086-005",
-        "source_title": "A Call to Backsliders",
-        "author": "john-wesley",
-        "verses": "28-29"
-      },
-      {
-        "passage_id": "jw-sermon-086-015",
-        "source_title": "A Call to Backsliders",
-        "author": "john-wesley",
-        "verses": "29-30"
-      }
     ]
   },
   "Matthew": {
@@ -84306,6 +84172,12 @@
         "passage_id": "jw-notes-nt-matt-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "25"
+      },
+      {
+        "passage_id": "jw-sermon-040-026",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "21"
       }
     ],
     "10": [
@@ -84676,6 +84548,24 @@
         "passage_id": "jw-notes-nt-matt-011",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "30"
+      },
+      {
+        "passage_id": "jw-sermon-040-011",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "11"
+      },
+      {
+        "passage_id": "jw-sermon-040-011",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "12"
+      },
+      {
+        "passage_id": "jw-sermon-040-025",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "29"
       }
     ],
     "12": [
@@ -84900,6 +84790,12 @@
         "passage_id": "jw-notes-nt-matt-012",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "48"
+      },
+      {
+        "passage_id": "jw-sermon-086-005",
+        "source_title": "A Call to Backsliders",
+        "author": "john-wesley",
+        "verses": "31-32"
       }
     ],
     "13": [
@@ -86488,6 +86384,18 @@
         "passage_id": "jw-notes-nt-matt-022",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "46"
+      },
+      {
+        "passage_id": "jw-sermon-040-011",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "29"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "33"
       }
     ],
     "23": [
@@ -86664,6 +86572,18 @@
         "passage_id": "jw-notes-nt-matt-023",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "39"
+      },
+      {
+        "passage_id": "jw-sermon-040-024",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "4"
+      },
+      {
+        "passage_id": "jw-free-grace-012",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "37"
       }
     ],
     "24": [
@@ -87908,6 +87828,12 @@
         "passage_id": "jw-notes-nt-matt-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "25"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
       }
     ],
     "5": [
@@ -88348,6 +88274,12 @@
         "passage_id": "jw-notes-nt-matt-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "48"
+      },
+      {
+        "passage_id": "jw-sermon-040-005",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "22"
       }
     ],
     "6": [
@@ -88536,6 +88468,24 @@
         "passage_id": "jw-notes-nt-matt-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "34"
+      },
+      {
+        "passage_id": "jw-means-of-grace-008",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "6"
+      },
+      {
+        "passage_id": "jw-sermon-026-000",
+        "source_title": "Upon Our Lord's Sermon on the Mount VI",
+        "author": "john-wesley",
+        "verses": "1-15"
+      },
+      {
+        "passage_id": "jw-sermon-026-016",
+        "source_title": "Upon Our Lord's Sermon on the Mount VI",
+        "author": "john-wesley",
+        "verses": "14-15"
       }
     ],
     "7": [
@@ -88706,6 +88656,24 @@
         "passage_id": "jw-notes-nt-matt-007",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "29"
+      },
+      {
+        "passage_id": "jw-means-of-grace-006",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "7-8"
+      },
+      {
+        "passage_id": "jw-means-of-grace-007",
+        "source_title": "The Means of Grace",
+        "author": "john-wesley",
+        "verses": "9-11"
+      },
+      {
+        "passage_id": "jw-sermon-040-023",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "17-18"
       }
     ],
     "8": [
@@ -89004,126 +88972,6 @@
         "passage_id": "jw-notes-nt-matt-009",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "38"
-      }
-    ],
-    "7": [
-      {
-        "passage_id": "jw-means-of-grace-006",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "7-8"
-      },
-      {
-        "passage_id": "jw-means-of-grace-007",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "9-11"
-      },
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "17-18"
-      }
-    ],
-    "6": [
-      {
-        "passage_id": "jw-means-of-grace-008",
-        "source_title": "The Means of Grace",
-        "author": "john-wesley",
-        "verses": "6"
-      },
-      {
-        "passage_id": "jw-sermon-026-000",
-        "source_title": "Upon Our Lord's Sermon on the Mount VI",
-        "author": "john-wesley",
-        "verses": "1-15"
-      },
-      {
-        "passage_id": "jw-sermon-026-016",
-        "source_title": "Upon Our Lord's Sermon on the Mount VI",
-        "author": "john-wesley",
-        "verses": "14-15"
-      }
-    ],
-    "5": [
-      {
-        "passage_id": "jw-sermon-040-005",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "22"
-      }
-    ],
-    "11": [
-      {
-        "passage_id": "jw-sermon-040-011",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "11"
-      },
-      {
-        "passage_id": "jw-sermon-040-011",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "12"
-      },
-      {
-        "passage_id": "jw-sermon-040-025",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "29"
-      }
-    ],
-    "22": [
-      {
-        "passage_id": "jw-sermon-040-011",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "29"
-      },
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "33"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-sermon-040-023",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
-      }
-    ],
-    "23": [
-      {
-        "passage_id": "jw-sermon-040-024",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "4"
-      },
-      {
-        "passage_id": "jw-free-grace-012",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "37"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-026",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "21"
-      }
-    ],
-    "12": [
-      {
-        "passage_id": "jw-sermon-086-005",
-        "source_title": "A Call to Backsliders",
-        "author": "john-wesley",
-        "verses": "31-32"
       }
     ]
   },
@@ -93068,6 +92916,12 @@
         "passage_id": "jw-notes-ot-num-023",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "28"
+      },
+      {
+        "passage_id": "jw-sermon-053-000",
+        "source_title": "On the Death of the Rev. Mr. George Whitefield",
+        "author": "john-wesley",
+        "verses": "10"
       }
     ],
     "24": [
@@ -94699,14 +94553,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "21"
       }
-    ],
-    "23": [
-      {
-        "passage_id": "jw-sermon-053-000",
-        "source_title": "On the Death of the Rev. Mr. George Whitefield",
-        "author": "john-wesley",
-        "verses": "10"
-      }
     ]
   },
   "Obadiah": {
@@ -95102,6 +94948,12 @@
         "passage_id": "jw-notes-nt-phil-001",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "30"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "9"
       }
     ],
     "2": [
@@ -95290,6 +95142,12 @@
         "passage_id": "jw-notes-nt-phil-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "30"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "7"
       }
     ],
     "3": [
@@ -95436,6 +95294,24 @@
         "passage_id": "jw-notes-nt-phil-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-sermon-040-000",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "12"
+      },
+      {
+        "passage_id": "jw-sermon-040-000",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "15"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "13-14"
       }
     ],
     "4": [
@@ -95534,42 +95410,6 @@
         "passage_id": "jw-notes-nt-phil-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "19"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-000",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "12"
-      },
-      {
-        "passage_id": "jw-sermon-040-000",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "15"
-      },
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "13-14"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "7"
-      }
-    ],
-    "1": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "9"
       }
     ]
   },
@@ -97478,6 +97318,18 @@
         "passage_id": "jw-notes-ot-prov-024",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "32"
+      },
+      {
+        "passage_id": "jw-sermon-040-012",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "16"
+      },
+      {
+        "passage_id": "jw-sermon-040-012",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "15"
       }
     ],
     "25": [
@@ -98138,6 +97990,12 @@
         "passage_id": "jw-notes-ot-prov-003",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "35"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "6"
       }
     ],
     "30": [
@@ -98941,28 +98799,6 @@
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "17"
       }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "6"
-      }
-    ],
-    "24": [
-      {
-        "passage_id": "jw-sermon-040-012",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "16"
-      },
-      {
-        "passage_id": "jw-sermon-040-012",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "15"
-      }
     ]
   },
   "Psalms": {
@@ -99390,6 +99226,12 @@
         "passage_id": "jw-notes-on-old-testament-054",
         "source_title": "Notes On Old Testament",
         "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "10"
       }
     ],
     "54": [
@@ -99466,6 +99308,12 @@
         "passage_id": "jw-notes-on-old-testament-698",
         "source_title": "Notes On Old Testament",
         "verses": "17"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "18"
       }
     ],
     "69": [
@@ -99596,6 +99444,12 @@
         "passage_id": "cw-sermon-129-000",
         "source_title": "Sermon 129",
         "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-040-002",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "2"
       }
     ],
     "99": [
@@ -99604,30 +99458,6 @@
         "passage_id": "jw-notes-on-old-testament-351",
         "source_title": "Notes On Old Testament",
         "verses": "6"
-      }
-    ],
-    "97": [
-      {
-        "passage_id": "jw-sermon-040-002",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "2"
-      }
-    ],
-    "68": [
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "18"
-      }
-    ],
-    "51": [
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "10"
       }
     ]
   },
@@ -102650,6 +102480,12 @@
         "passage_id": "jw-notes-nt-rom-010",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "12"
       }
     ],
     "11": [
@@ -103252,6 +103088,12 @@
         "passage_id": "jw-notes-nt-rom-014",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "23"
+      },
+      {
+        "passage_id": "jw-free-grace-011",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "15"
       }
     ],
     "15": [
@@ -103762,6 +103604,12 @@
         "passage_id": "jw-notes-nt-rom-002",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "29"
+      },
+      {
+        "passage_id": "jw-free-grace-010",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "11"
       }
     ],
     "3": [
@@ -103974,6 +103822,12 @@
         "passage_id": "jw-notes-nt-rom-003",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "31"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "4"
       }
     ],
     "4": [
@@ -104162,6 +104016,12 @@
         "passage_id": "jw-notes-nt-rom-004",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "25"
+      },
+      {
+        "passage_id": "jw-free-grace-010",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "15"
       }
     ],
     "5": [
@@ -104350,6 +104210,18 @@
         "passage_id": "jw-notes-nt-rom-005",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "21"
+      },
+      {
+        "passage_id": "jw-sermon-040-006",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
+      },
+      {
+        "passage_id": "jw-sermon-040-007",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1"
       }
     ],
     "6": [
@@ -104466,6 +104338,36 @@
         "passage_id": "jw-notes-nt-rom-006",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "23"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "1-2"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "5"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "6-7"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "11"
+      },
+      {
+        "passage_id": "jw-sermon-040-008",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "14-18"
       }
     ],
     "7": [
@@ -104944,6 +104846,36 @@
         "passage_id": "jw-notes-nt-rom-008",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "38"
+      },
+      {
+        "passage_id": "jw-sermon-040-001",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "28"
+      },
+      {
+        "passage_id": "jw-sermon-040-014",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "37"
+      },
+      {
+        "passage_id": "jw-sermon-040-020",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "2"
+      },
+      {
+        "passage_id": "jw-sermon-040-028",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "21"
+      },
+      {
+        "passage_id": "jw-free-grace-010",
+        "source_title": "Free Grace",
+        "author": "john-wesley",
+        "verses": "29"
       }
     ],
     "9": [
@@ -105162,124 +105094,6 @@
         "passage_id": "jw-notes-nt-rom-009",
         "source_title": "Explanatory Notes on the New Testament",
         "verses": "33"
-      }
-    ],
-    "8": [
-      {
-        "passage_id": "jw-sermon-040-001",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "28"
-      },
-      {
-        "passage_id": "jw-sermon-040-014",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "37"
-      },
-      {
-        "passage_id": "jw-sermon-040-020",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "2"
-      },
-      {
-        "passage_id": "jw-sermon-040-028",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "21"
-      },
-      {
-        "passage_id": "jw-free-grace-010",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "29"
-      }
-    ],
-    "5": [
-      {
-        "passage_id": "jw-sermon-040-006",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      },
-      {
-        "passage_id": "jw-sermon-040-007",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1"
-      }
-    ],
-    "3": [
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "4"
-      }
-    ],
-    "6": [
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "1-2"
-      },
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "5"
-      },
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "6-7"
-      },
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "11"
-      },
-      {
-        "passage_id": "jw-sermon-040-008",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "14-18"
-      }
-    ],
-    "4": [
-      {
-        "passage_id": "jw-free-grace-010",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "15"
-      }
-    ],
-    "2": [
-      {
-        "passage_id": "jw-free-grace-010",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "11"
-      }
-    ],
-    "10": [
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "12"
-      }
-    ],
-    "14": [
-      {
-        "passage_id": "jw-free-grace-011",
-        "source_title": "Free Grace",
-        "author": "john-wesley",
-        "verses": "15"
       }
     ]
   },
@@ -106928,6 +106742,12 @@
         "passage_id": "jw-notes-ot-zech-012",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "13"
+      },
+      {
+        "passage_id": "jw-sermon-040-015",
+        "source_title": "Christian Perfection",
+        "author": "john-wesley",
+        "verses": "8"
       }
     ],
     "13": [
@@ -107716,14 +107536,6 @@
         "passage_id": "jw-notes-ot-zech-009",
         "source_title": "Explanatory Notes on the Old Testament",
         "verses": "17"
-      }
-    ],
-    "12": [
-      {
-        "passage_id": "jw-sermon-040-015",
-        "source_title": "Christian Perfection",
-        "author": "john-wesley",
-        "verses": "8"
       }
     ]
   },
