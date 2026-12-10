@@ -1,0 +1,10 @@
+local_file,method,what_and_why
+sermon-016-the-means-of-grace.txt,swap parallel text,"old file was a restructured summary, not Wesley's wording (inserted headings, condensed paragraphs); replaced by ResourceUMC text"
+sermon-026-upon-our-lords-sermon-on-the-mount-vi.txt,extract_resourceumc.py,restored appended hymn (9 stanzas) dropped by <ol> bug
+sermon-039-catholic-spirit.txt,"swap parallel text, tail trimmed","old file abridged with inserted headings; hymn tail (¶46-54, ""added in some editions"" per ResourceUMC) removed from raw, kept in parallel tree"
+sermon-040-christian-perfection.txt,extract_resourceumc.py,restored appended hymn + title (28 stanzas) dropped by <ol> bug
+sermon-053-on-the-death-of-george-whitefield.txt,swap parallel text,old file carried editor/Sugden notes; ResourceUMC text complete incl. appended hymn
+sermon-086-a-call-to-backsliders.txt,extract_resourceumc.py,"restored 3,545 words dropped by <ol> bug; label 2. merged"
+sermon-109.txt,extract_resourceumc.py,lone label 12. merged into its paragraph
+sermon-128-free-grace.txt,"swap parallel text, epigraph fixed",old file abridged/mangled; Wesley's preface + advertisement present; blockquote moved from heading to the scripture text (¶5)
+sermon-138.txt,extract_resourceumc.py,restored 3-item enumeration dropped by <ol> bug
