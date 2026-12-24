@@ -1,0 +1,5 @@
+# regenerable intermediates; bibliography.* has inflated counts and is superseded by ~/wesley-reading
+units.jsonl
+mentions.jsonl
+bibliography.csv
+bibliography.md
